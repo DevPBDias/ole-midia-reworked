@@ -1,5 +1,30 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Variáveis de Ambiente Necessárias
+
+Crie um arquivo `.env.local` na raiz do projeto com as seguintes variáveis:
+
+### Firebase
+```
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_messaging_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+```
+
+### Vercel Blob
+```
+BLOB_READ_WRITE_TOKEN=your_vercel_blob_token
+```
+
+**Nota:** O token do Vercel Blob pode ser obtido em:
+- Dashboard da Vercel → Settings → Environment Variables
+- Ou através do comando: `vercel env pull`
+
+**Importante:** Certifique-se de que as regras do Firestore permitem leitura e escrita na coleção `images`.
+
 ## Getting Started
 
 First, run the development server:
